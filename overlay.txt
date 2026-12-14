@@ -2,7 +2,7 @@
 name = семкоед
 
 button1 = Скачать
-button1 download = hhttps://github.com/bigpluggssd/semkoedoff/releases/download/1.0/semkoed.apk
+button1 download = https://github.com/bigpluggssd/semkoedoff/releases/download/1.0/semkoed.apk
 
 //button2 =
 //button2 download =
