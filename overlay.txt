@@ -1,1 +1,15 @@
-в
+[card1]
+name = семкоед
+
+button1 = Скачать
+button1 download = hhttps://github.com/bigpluggssd/semkoedoff/releases/download/1.0/semkoed.apk
+
+//button2 =
+//button2 download =
+
+//button3 = 
+//button3 download = 
+
+preview = лузгай семки открывай пацанов!
+
+description =  лузгай семки открывай пацанов!
