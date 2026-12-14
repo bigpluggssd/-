@@ -13,3 +13,5 @@ button1 download = https://github.com/bigpluggssd/semkoedoff/releases/download/1
 preview = лузгай семки открывай пацанов!
 
 description =  лузгай семки открывай пацанов!
+
+whatsnew = хз че то исправил там поправил и сойдет
