@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nova Store</title>
+<style>body{background:#121316;color:#eff0f5;font-family:sans-serif;text-align:center;padding:48px 20px}
+a.b{display:inline-block;margin-top:24px;padding:16px 32px;border-radius:30px;background:#aec2ff;color:#182656;text-decoration:none;font-weight:600}</style></head>
+<body><h2 id="t">Nova Store</h2><p>Открываем приложение в магазине…</p>
+<a class="b" id="go" href="#">Открыть в Nova Store</a>
+<script>
+var n = new URLSearchParams(location.search).get("app") || "";
+document.getElementById("t").textContent = n || "Nova Store";
+var link = "novastore://app/" + encodeURIComponent(n);
+document.getElementById("go").href = link;
+if (n) location.href = link;
+</script></body></html>
