@@ -16,6 +16,12 @@ description =  лузгай семки открывай пацанов!
 
 whatsnew = хз че то исправил там поправил и сойдет
 
+screenshots = https://github.com/bigpluggssd/semkoedoff/blob/main/photo/1.jpg
+screenshots = https://github.com/bigpluggssd/semkoedoff/blob/main/photo/2.jpg
+screenshots = https://github.com/bigpluggssd/semkoedoff/blob/main/photo/3.jpg
+screenshots = https://github.com/bigpluggssd/semkoedoff/blob/main/photo/4.jpg
+screenshots = https://github.com/bigpluggssd/semkoedoff/blob/main/photo/5.jpg
+
 [card2]
 name = ByeByeDPI
 
