@@ -43,7 +43,8 @@ input.s{width:100%;height:48px;border:0;border-radius:24px;background:var(--sf);
 .hero small{color:var(--dim)}
 .links{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
 .shots{display:flex;gap:10px;overflow-x:auto;padding:4px 0}
-.shots img{height:300px;border-radius:16px;background:var(--sf)}
+.shots>:first-child{margin-left:auto}.shots>:last-child{margin-right:auto}
+.shots img{flex:none;height:300px;border-radius:16px;background:var(--sf)}
 .note{color:#a5a8b4;font-size:14px;text-align:center;margin:10px 4px 0}
 .modal{position:fixed;inset:0;background:rgba(0,0,0,.6);display:none;align-items:flex-end;justify-content:center;z-index:9}
 .modal.on{display:flex}
@@ -161,7 +162,7 @@ function details(c){
   var top=el('<div class="top"><button class="back">‹</button><div class="sp"></div><button class="btn out">Поделиться</button></div>');
   top.querySelector(".back").onclick=function(){if(history.length>1&&document.referrer.indexOf(location.host)>=0)history.back();else go("",true)};
   top.querySelector(".btn").onclick=function(){var l=/github\.io$/.test(location.hostname)?location.origin+location.pathname+"?app="+encodeURIComponent(c.name):location.origin+"/a/"+encodeURIComponent(c.name);
-    if(navigator.share)navigator.share({title:c.name,text:c.name+" — Nova Store",url:l}).catch(function(){});
+    if(navigator.share)navigator.share({title:c.name,text:c.name+" в Nova Store",url:l}).catch(function(){});
     else if(navigator.clipboard){navigator.clipboard.writeText(l);alert("Ссылка скопирована")}};
   app.appendChild(top);
   var hero=el('<div class="hero"><div><h2></h2><small></small></div></div>');
@@ -170,7 +171,7 @@ function details(c){
   if(c.preview){var p=el('<div class="txt" style="color:var(--dim);margin-bottom:16px"></div>');p.textContent=c.preview;app.appendChild(p)}
   if(hasApk(c)){
     var b=el('<button class="btn big">Установить</button>');b.onclick=function(){install(c)};app.appendChild(b);
-    app.appendChild(el('<div class="note">Скачивание — только в приложении Nova Store</div>'))}
+    app.appendChild(el('<div class="note">Скачивание только в приложении Nova Store</div>'))}
   if(c.description)app.appendChild(section("Описание",fmt(c.description),true));
   var other=c.buttons.filter(function(b){return !/\.apk/i.test(b.url)});
   if(other.length){var l=el('<div class="links"></div>');
@@ -195,7 +196,7 @@ $("modal").onclick=function(e){if(e.target==$("modal"))$("modal").className="mod
 
 function route(){
   var n=new URLSearchParams(location.search).get("app"),c=n&&find(n);
-  document.title=c?c.name+" — Nova Store":"Nova Store";
+  document.title=c?c.name+" | Nova Store":"Nova Store";
   if(c)details(c);else{if(n)history.replaceState(null,"",location.pathname);list()}}
 window.onpopstate=route;
 fetch(OVERLAY+"?t="+Date.now()).then(function(r){if(!r.ok)throw new Error("overlay.txt: "+r.status);return r.text()})
