@@ -35,7 +35,7 @@ whatsnew = -
 name = kalokraft 3
 
 button1 = Скачать
-button1 download = https://github.com/bigpluggssd/-/blob/main/app/Kalokraft.apk
+button1 download = https://github.com/bigpluggssd/-/releases/download/1488/Kalokraft.apk
 
 //button2 =
 //button2 download =
