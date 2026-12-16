@@ -22,14 +22,19 @@ screenshots = https://github.com/bigpluggssd/semkoedoff/blob/main/photo/3.jpg
 screenshots = https://github.com/bigpluggssd/semkoedoff/blob/main/photo/4.jpg
 
 [card2]
-name = ByeByeDPI https://github.com/bigpluggssd/-/blob/main/app/Kalokraft.apk
+name = ByeByeDPI
 
 button1 = Скачать
 button1 download = https://github.com/bigpluggssd/ByeByeRemaster/releases/download/1.8.2/ByeByeRemaster.apk
 
 preview = -
-description = -
-whatsnew = -
+description = релиз  
+whatsnew =
+-редизайн
+-статистика
+-добавлена поддержка профиля
+-табл. лидера
+-две новые вкладки
 
 [card3]
 name = kalokraft 3
@@ -43,7 +48,7 @@ button1 download = https://github.com/bigpluggssd/-/releases/download/1488/Kalok
 //button3 = 
 //button3 download = 
 
-preview = крутой
+preview = ИГРА БОГОВ ВЫШЛА ЧИТАТЬ ОПИСАНИЕ
 
 description = СРОЧНО ПОКУПАЙТЕ ПОКА НЕ ЗАПРЕТИЛИ ВООН И НЕ ЗАБРАЛИ В АРМИЮ!!
 вы думали майнкрафт эта вершина игровой индустрии?? ха три раза пацаны!! вы просто не видели наш шедевр от которого у илона маска отвалилась челюсть а у соседа сгорел роутер - встречайте легенду КАЛОКРАФТ 3!!
