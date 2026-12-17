@@ -39,6 +39,10 @@ whatsnew =
 [card3]
 name = kalokraft 3
 
+age = 18+
+open win = скачивая данное соглашени вы принимаете наше приложение что мы вас картошка ах ну точчно ага угу 
+error = додик ты не принял политику
+
 button1 = Скачать
 button1 download = https://github.com/bigpluggssd/-/releases/download/1488/Kalokraft.apk
 
@@ -99,8 +103,6 @@ description = СРОЧНО ПОКУПАЙТЕ ПОКА НЕ ЗАПРЕТИЛИ �
 7. наслаждайся шедевром и не забудь погладить пузо третьей рукой перед сном!!
 
 whatsnew = РЕЛИЗ!
-
-age = 18+
 
 [card4]
 name = vk plus
