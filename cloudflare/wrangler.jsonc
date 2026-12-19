@@ -1,0 +1,11 @@
+{
+  // Имя должно совпадать с именем Worker в панели Cloudflare (у тебя: aaaaaaaa)
+  "name": "aaaaaaaa",
+  "main": "worker.js",
+  "compatibility_date": "2025-01-01",
+  "assets": { "directory": "./public", "binding": "ASSETS" },
+  // хранилище иконок и веса; Cloudflare создаст его само при деплое
+  "kv_namespaces": [{ "binding": "ICONS" }],
+  // не стирать переменные и секреты (UPLOAD_TOKEN), заданные в панели
+  "keep_vars": true
+}
