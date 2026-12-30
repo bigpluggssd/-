@@ -131,3 +131,19 @@ preview =
 
 description = голубь и открытый мир и т.д
 whatsnew =  
+
+[card6]
+name = EGG
+
+button1 = Скачать
+button1 download = https://github.com/bigpluggssd/-/releases/download/1488/EGG.apk
+//button2 =
+//button2 download =
+
+//button3 = 
+//button3 download = 
+
+preview = CISOCUSJAJ
+
+description = EGG HFOSJCHSIKAJ
+whatsnew =
