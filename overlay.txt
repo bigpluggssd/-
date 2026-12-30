@@ -116,5 +116,18 @@ button1 download = https://github.com/bigpluggssd/-/releases/download/1488/VKPlu
 
 preview = 
 
-description =  призрак и т.д
-whatsnew = 
+[card5]
+name = golyb
+
+button1 = Скачать
+button1 download = https://github.com/bigpluggssd/-/releases/download/1488/golubi.apk
+//button2 =
+//button2 download =
+
+//button3 = 
+//button3 download = 
+
+preview = 
+
+description = голубь и открытый мир и т.д
+whatsnew =  
