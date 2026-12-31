@@ -136,7 +136,7 @@ whatsnew =
 name = EGG
 
 button1 = Скачать
-button1 download = https://github.com/bigpluggssd/-/releases/download/1488/EGG.apk
+button1 download = https://github.com/bigpluggssd/egg/releases/download/1.1/EGG.apk
 //button2 =
 //button2 download =
 
